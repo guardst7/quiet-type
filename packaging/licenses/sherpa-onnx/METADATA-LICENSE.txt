@@ -1,0 +1,3 @@
+sherpa-onnx 2.0.3
+License: Apache licensed, as found in the LICENSE file
+

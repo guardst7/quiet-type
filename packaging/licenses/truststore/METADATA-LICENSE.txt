@@ -1,0 +1,4 @@
+truststore 0.10.5
+License: MIT
+Documentation, https://truststore.readthedocs.io
+Source, https://github.com/sethmlarson/truststore

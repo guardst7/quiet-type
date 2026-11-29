@@ -1,0 +1,4 @@
+flatbuffers 25.12.19
+License: Apache 2.0
+Documentation, https://google.github.io/flatbuffers/
+Source, https://github.com/google/flatbuffers

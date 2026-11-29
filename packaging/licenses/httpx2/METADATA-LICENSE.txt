@@ -1,0 +1,5 @@
+httpx2 2.16.2
+License: BSD-3-Clause
+Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md
+Homepage, https://github.com/pydantic/httpx2
+Source, https://github.com/pydantic/httpx2

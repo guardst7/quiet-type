@@ -1,0 +1,6 @@
+python-docx 1.2.0
+License: MIT
+Changelog, https://github.com/python-openxml/python-docx/blob/master/HISTORY.rst
+Documentation, https://python-docx.readthedocs.org/en/latest/
+Homepage, https://github.com/python-openxml/python-docx
+Repository, https://github.com/python-openxml/python-docx

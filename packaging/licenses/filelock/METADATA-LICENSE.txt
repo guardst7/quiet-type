@@ -1,0 +1,7 @@
+filelock 4.3.2
+License: MIT
+Changelog, https://py-filelock.readthedocs.io/en/latest/changelog.html
+Documentation, https://py-filelock.readthedocs.io
+Homepage, https://github.com/tox-dev/filelock
+Source, https://github.com/tox-dev/filelock
+Tracker, https://github.com/tox-dev/filelock/issues

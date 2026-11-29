@@ -1,0 +1,6 @@
+hf-xet 1.8.0
+License: Apache-2.0
+Documentation, https://huggingface.co/docs/hub/xet/index
+Homepage, https://github.com/huggingface/xet-core
+Issues, https://github.com/huggingface/xet-core/issues
+Repository, https://github.com/huggingface/xet-core.git

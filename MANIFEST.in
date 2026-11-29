@@ -1,0 +1,10 @@
+include requirements.lock THIRD_PARTY_NOTICES.md
+recursive-include docs *.md *.json
+recursive-include scripts *.py *.ps1
+recursive-include packaging *.spec *.iss *.svg *.ico *.txt
+recursive-include packaging/licenses *
+recursive-include src/quiettype/assets *
+recursive-include .github *.yml
+global-exclude *.py[cod]
+prune build
+prune dist

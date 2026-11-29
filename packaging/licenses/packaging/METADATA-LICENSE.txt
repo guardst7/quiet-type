@@ -1,0 +1,4 @@
+packaging 26.4
+License: Apache-2.0 OR BSD-2-Clause
+Documentation, https://packaging.pypa.io/
+Source, https://github.com/pypa/packaging

@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "date": "2026-11-28",
+  "platform": "Windows 11 x64",
+  "packaged_inference": [
+    {
+      "format": "txt",
+      "ok": true,
+      "segments": 1,
+      "seconds": 2.4
+    },
+    {
+      "format": "docx",
+      "ok": true,
+      "segments": 1,
+      "seconds": 2.08
+    },
+    {
+      "format": "srt",
+      "ok": true,
+      "segments": 4,
+      "seconds": 3.11
+    }
+  ],
+  "native_gui": {
+    "compact_window": true,
+    "help": true,
+    "settings": true,
+    "shutdown_exit_code": 0
+  },
+  "installer_compilation": "completed",
+  "clean_machine_installation": "pending",
+  "native_linux": "pending",
+  "code_signing": "pending"
+}

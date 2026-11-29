@@ -1,0 +1,11 @@
+{
+  "offline_network_blocked": true,
+  "jfk_text": "And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.",
+  "streamed_text": "And so my fellow Americans ask not what your country can do for you, ask what you can do for your country.",
+  "speaker_labels": [
+    "Speaker 1",
+    "Speaker 2"
+  ],
+  "diarization_turns": 4,
+  "total_seconds": 6.79
+}

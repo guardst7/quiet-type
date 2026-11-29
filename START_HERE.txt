@@ -1,0 +1,80 @@
+PROJECT LOCATION: C:\Repos\quiet-type
+
+Installers and ZIPs are in the releases subfolder. Source code is at this folder’s root. Build tools, downloaded models and the development environment are in work.
+
+QUIETTYPE 0.1.0 — START HERE
+
+QuietType recognizes English on your computer. No account or cloud transcription
+is required. Recognition files download once during setup; speech then works offline.
+
+WINDOWS 11
+
+1. Open QuietType-0.1.0-Windows-Setup.exe and follow the installer.
+2. Open QuietType from the Start menu.
+3. Open Settings, select Base, and click Download selected model (about 148 MB).
+4. Choose your microphone and click Save.
+
+The portable ZIP is an alternative: extract the ENTIRE folder, then open
+QuietType.exe. Keep the _internal folder beside it. You do not need Python installed.
+
+LIVE DICTATION
+
+Click Activate. After loading, the app gives you five seconds to switch to a text
+field in your chosen application. Stable text appears in short groups as you speak.
+Click Stop, or say “command stop listening.”
+
+Changing destination windows stops typing. The preview may contain final words that
+were not inserted after stopping; review the destination and copy any missing text.
+Click Full app to access recording, imports and saving. Show transcript expands the
+preview. Settings can keep the small window on top.
+
+VOICE COMMANDS
+
+Pause before and after each command. The word “command” is required.
+
+  command new paragraph
+  command new line
+  command delete last sentence
+  command stop listening
+
+For deletion, leave the cursor at the end of the dictated text. After editing or
+moving the cursor manually, stop and reactivate first. Open Commands inside the app
+for the full guide. You can disable voice commands in Settings.
+
+MEETINGS AND FILES
+
+Click Full app, then Transcribe. Choose Microphone, Computer audio, or Both. Use
+headphones with Both to avoid duplicate pickup. Click Record, then Stop. The final
+local pass refines the live preview. Import file accepts common audio/video formats.
+
+For speaker labels, first download the additional speaker models in Settings (about
+47 MB). Labels and timestamps are added after recording/import. Labels are estimates;
+choose a known speaker count when possible.
+
+SAVE ONLY WHEN YOU CHOOSE
+
+Save transcript exports TXT, Word/DOCX, JSON, or subtitles for transcription sessions.
+Save audio exports WAV. Audio and transcript saves are separate. Unsaved session
+content stays in RAM and is discarded when you confirm New or closing the app.
+The default recording/import limit is 90 minutes; split longer recordings.
+
+LINUX MINT
+
+Open QuietType-0.1.0-Linux-amd64.deb in the Software Installer, or use:
+
+  sudo apt install ./QuietType-0.1.0-Linux-amd64.deb
+
+Launch QuietType from the applications menu and complete the same model setup.
+Cross-app typing requires an X11/Xorg session. Recording/import also works on
+Wayland. The package includes its own Python runtime and libraries.
+
+RELEASE STATUS
+
+This is a working release candidate, with 42 automated tests and real offline audio
+checks. Windows builds are unsigned. The Linux package was assembled and inspected
+on Windows and still needs native Mint testing. Clean-machine installation, broad
+destination-app compatibility and longer hardware acceptance tests remain pending.
+Windows administrator-level apps and some protected text fields may reject typing.
+
+The complete source ZIP includes architecture notes, validation evidence, notices,
+a handoff document and the remaining production release checklist.

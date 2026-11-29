@@ -1,0 +1,8 @@
+numpy 2.5.5
+License: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+homepage, https://numpy.org
+documentation, https://numpy.org/doc/
+source, https://github.com/numpy/numpy
+download, https://pypi.org/project/numpy/#files
+tracker, https://github.com/numpy/numpy/issues
+release notes, https://numpy.org/doc/stable/release

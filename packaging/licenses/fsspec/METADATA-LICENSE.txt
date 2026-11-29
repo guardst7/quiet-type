@@ -1,0 +1,5 @@
+fsspec 2026.9.0
+License: BSD-3-Clause
+Changelog, https://filesystem-spec.readthedocs.io/en/latest/changelog.html
+Documentation, https://filesystem-spec.readthedocs.io/en/latest/
+Homepage, https://github.com/fsspec/filesystem_spec

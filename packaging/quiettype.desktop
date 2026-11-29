@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=QuietType
+Comment=Private offline dictation and transcription
+Exec=/opt/quiettype/quiettype
+Icon=quiettype
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Utility;Accessibility;
+Keywords=dictation;speech;transcription;offline;
+StartupWMClass=QuietType

@@ -1,0 +1,29 @@
+{
+  "original_workspace": "C:\\Users\\seant\\Documents\\Codex\\2026-11-28\\i-wo",
+  "destination": "C:\\Repos\\quiet-type",
+  "project_and_release_files": "SHA-256 verified before relocation adjustments",
+  "build_support_files": 18122,
+  "build_support_bytes": 1985431995,
+  "build_support_verification": "All relative paths and sizes match; selected runtime, compiler and model files also SHA-256 verified",
+  "selected_hashed_build_files": [
+    "linux-python.tar.gz",
+    "test-home/data/models/base.en/model.bin",
+    "test-home/data/models/speakers/embedding.onnx",
+    "test-home/data/models/speakers/segmentation.onnx",
+    "inno/tools/ISCC.exe",
+    "venv/Scripts/python.exe"
+  ],
+  "original_workspace_preserved": true,
+  "virtual_environment": {
+    "python": "C:\\Repos\\quiet-type\\work\\venv\\Scripts\\python.exe",
+    "regenerated_launchers": 61
+  },
+  "verification_after_relocation": {
+    "imported_source": "C:\\Repos\\quiet-type\\src\\quiettype\\__init__.py",
+    "automated_tests_passed": 42,
+    "offline_recognition": "passed",
+    "streaming": "passed",
+    "speaker_labels": "two speakers detected",
+    "release_checksums_verified": 4
+  }
+}

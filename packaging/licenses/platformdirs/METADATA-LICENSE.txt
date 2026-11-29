@@ -1,0 +1,7 @@
+platformdirs 4.14.9
+License: MIT
+Changelog, https://platformdirs.readthedocs.io/en/latest/changelog.html
+Documentation, https://platformdirs.readthedocs.io
+Homepage, https://github.com/tox-dev/platformdirs
+Source, https://github.com/tox-dev/platformdirs
+Tracker, https://github.com/tox-dev/platformdirs/issues

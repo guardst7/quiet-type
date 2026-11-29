@@ -1,0 +1,6 @@
+ctranslate2 4.9.1
+License: MIT
+Documentation, https://opennmt.net/CTranslate2
+Forum, https://forum.opennmt.net
+Gitter, https://gitter.im/OpenNMT/CTranslate2
+Source, https://github.com/OpenNMT/CTranslate2
